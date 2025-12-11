@@ -1,0 +1,55 @@
+PS C:\Users\Prakriti\Downloads\Portfolio-main\Portfolio-main> tree /f /a
+Folder PATH listing for volume OS
+Volume serial number is 2607-AD3D
+C:.
+|   .gitignore
+|   package-lock.json
+|   package.json
+|   postcss.config.js
+|   README.md
+|   tailwind.config.js
+|   vercel.json
+|
++---public
+|       index.html
+|       Resume.pdf
+|
+\---src
+    |   App.css
+    |   App.js
+    |   index.css
+    |   index.js
+    |
+    +---components
+    |   +---Experience
+    |   |       Experience.css
+    |   |       Experience.js
+    |   |
+    |   +---GithubActivity
+    |   |       GithubActivity.css
+    |   |       GithubActivity.js
+    |   |
+    |   +---Hero
+    |   |       Hero.css
+    |   |       Hero.js
+    |   |
+    |   +---Navbar
+    |   |       Navbar.css
+    |   |       Navbar.js
+    |   |
+    |   +---Projects
+    |   |       Projects.css
+    |   |       Projects.js
+    |   |
+    |   +---Skills
+    |   |       Skills.css
+    |   |       Skills.js
+    |   |
+    |   \---Socials
+    |           Socials.css
+    |           Socials.js
+    |
+    \---data
+            portfolio.js
+
+PS C:\Users\Prakriti\Downloads\Portfolio-main\Portfolio-main> 
